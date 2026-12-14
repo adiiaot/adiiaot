@@ -8,7 +8,7 @@ Product Engineer - Cross Asset Quant
 
 ### 🧠 Overview
 
-I’m a Cross-Asset Quant and Product Engineer building and scaling L2 Signals, an intraday trading system designed to bring systematic trading infrastructure to retail traders.
+I’m the Founder of L2 Signals Services and Product Engineer building and scaling L2 Signals, a rules-based deterministic trading system designed to bring systematic trading infrastructure to retail traders.
 
 Alongside trading systems, I build software products that turn complex workflows into practical, scalable systems.
 
@@ -75,7 +75,7 @@ It’s taking a complex problem, breaking it down into its underlying systems, a
 ---
 
 ### 🌐 Connect
-
+* **L2 Signals Services**:[https://l2signals.com/](https://l2signals.com)
 * **LinkedIn:** [https://www.linkedin.com/in/aotayo](https://www.linkedin.com/in/aotayo)
 * **X:** [https://x.com/Aot_ayo](https://x.com/Aot_ayo)
 * **Telegram:** [https://t.me/aotayo](https://t.me/aotayo)
